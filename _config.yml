@@ -12,7 +12,7 @@ site_theme               : "contrast" # The available themes options are "defaul
 title                    : "About"
 title_separator          : "-"
 name                     : &name "Jorge Sandoval"
-description              : &description "PhD - Fluid Dynamicist"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Lecturer in Fluid Mechanics"   # Update this with a general description of your site, this is the default if not overridden by a page
 #url                      : https://jcsandov.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 url                      : https://jcsandov.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
@@ -29,9 +29,9 @@ author:
   avatar           : "foto_clasica_square.jpg"
   name             : "Jorge Sandoval"
   #pronouns         : # example: "she/her"  
-  bio              : "PhD in Fluid Dynamics and Computational Methods<br><br><strong>Contact</strong>: jsandoval001@dundee.ac.uk<br><strong>webpage</strong>: jcsandov.github.io"
-  location         : "Edinburgh, UK"
-  employer         : "University of Dundee"
+  bio              : "Lecturer in Fluid Mechanics<br><br><strong>Contact</strong>: jorge.sandovalu@usm.cl<br><strong>webpage</strong>: jcsandov.github.io"
+  location         : "Santiago, Chile"
+  employer         : "Universidad Tecnica Federico Santa Maria"
   uri              : # URL
   #email            : "j.sandoval@ed.ac.uk" 
 
